@@ -4,9 +4,9 @@
     "AGENTS.md"
   ],
   "mcp": {
-    "hzdb": {
+    "metavr": {
       "type": "local",
-      "command": ["npx", "-y", "@meta-quest/hzdb", "mcp", "server"],
+      "command": ["npx", "-y", "metavr@latest", "mcp", "server"],
       "enabled": true
     }
   }
